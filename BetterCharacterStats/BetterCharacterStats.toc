@@ -1,0 +1,8 @@
+## Interface: 11200
+## Title: BetterCharacterStats
+## Author: moh | V+ Edit by Lokiy
+## Version: 1.16
+## SavedVariablesPerCharacter: BCSConfig
+
+BetterCharacterStats.xml
+BetterCharacterStats-BCPCompat.lua
